@@ -1,3 +1,5 @@
+> 🌐 **Language / 語言**: **English** · [繁體中文](Home-zh-Hant)
+
 # RollTag for lots of photos and footage
 
 RollTag is a **local viewer and library** for the photos and clips already on your Mac or external disks. Files stay where they are. Nothing is uploaded. Nothing is moved into a new “library” folder.

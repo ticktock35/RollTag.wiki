@@ -1,3 +1,5 @@
+> 🌐 **Language / 語言**: **English** · [繁體中文](GPX-Tracks-and-Geotagging-zh-Hant)
+
 # GPX tracks and geotagging
 
 Many mirrorless and cinema cameras (Sony, Canon, Nikon, Fujifilm, RED, Blackmagic) do not have built-in GPS to preserve battery.

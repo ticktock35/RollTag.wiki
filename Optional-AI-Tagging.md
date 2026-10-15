@@ -1,3 +1,5 @@
+> 🌐 **Language / 語言**: **English** · [繁體中文](Optional-AI-Tagging-zh-Hant)
+
 # Optional AI tagging
 
 Import **never** runs AI automatically. You can browse, play, search, and hand-tag without any setup or API key.

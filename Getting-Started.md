@@ -1,3 +1,5 @@
+> 🌐 **Language / 語言**: **English** · [繁體中文](Getting-Started-zh-Hant)
+
 # Getting started
 
 You need a **Mac with macOS 14 or newer**. No Apple Developer account.

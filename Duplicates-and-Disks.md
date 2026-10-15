@@ -1,3 +1,5 @@
+> 🌐 **Language / 語言**: **English** · [繁體中文](Duplicates-and-Disks-zh-Hant)
+
 # Duplicates, missing files, and disks
 
 ## Duplicate copies

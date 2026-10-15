@@ -1,3 +1,5 @@
+> 🌐 **Language / 語言**: **English** · [繁體中文](Viewing-Photos-and-Videos-zh-Hant)
+
 # Viewing photos and videos
 
 Treat RollTag like a viewer that happens to sit on top of your real folders.

@@ -1,3 +1,5 @@
+> 🌐 **Language / 語言**: **English** · [繁體中文](Tags-and-Search-zh-Hant)
+
 # Tags and search
 
 You do not have to organise the whole disk. Tag the trips, people, and shots you know you will want again. Everything else can wait.
