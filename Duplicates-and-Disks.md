@@ -37,8 +37,9 @@ Rescan online warehouses with **⌘R** after you dump a new card into the same f
 | What | Where |
 |---|---|
 | App settings, warehouse list, optional API keys, shortcuts | `~/rolltag/config.json` on this Mac — do not share this file |
+| Downloaded on-device AI models | `~/rolltag/models/` (Florence-2, RAM++) |
 | Place-name cache from GPS | `~/rolltag/geocode-cache.json` |
-| Tags, index, thumbnails | `<warehouse>/.rolltag/` on the **disk that holds the files** |
+| Tags, index, thumbnails, GPX tracks & folder clock offsets | `<warehouse>/.rolltag/` on the **disk that holds the files** |
 
 Deleting a warehouse in the app only removes the registration. **It does not delete photos or videos.**
 

@@ -38,7 +38,8 @@ Some containers (often AVI, MKV, WebM, MPEG, or odd HEVC/HDR) still **list** in 
 1. Click a few stills and a few clips. The viewer shows the **original file** (not a tiny camera thumbnail).
 2. Press **P** for full screen and flip through with **[** / **]**.
 3. Tag two files by hand and type those words in the search field, so you know find-later works.
-4. Add an AI key only if you want batch suggestions. Import **never** runs AI by itself.
+4. Try on-device AI tagging (**⌥⌘T**) — runs locally on your Mac with no cloud keys required.
+5. Click the **book icon** at the top right of the toolbar or check the Help menu anytime to read the in-app User Guide.
 
 Rescan disks that are currently online with **⌘R**.
 

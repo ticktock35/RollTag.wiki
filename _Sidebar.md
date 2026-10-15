@@ -4,6 +4,7 @@
 - [[Getting-Started]]
 - [[Viewing-Photos-and-Videos]]
 - [[Tags-and-Search]]
+- [[GPX-Tracks-and-Geotagging]]
 - [[Duplicates-and-Disks]]
 - [[Optional-AI-Tagging]]
 

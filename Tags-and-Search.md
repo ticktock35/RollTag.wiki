@@ -4,7 +4,7 @@ You do not have to organise the whole disk. Tag the trips, people, and shots you
 
 ## Narrow the pile first
 
-The **left sidebar** has smart lists: All, Tagged, Untagged, Missing, Duplicates, plus categories you have actually used.
+The **left sidebar** has smart lists: All, Tagged, Untagged, Missing, Duplicates, and categories you have actually used. When GPX tracks are imported, a **GPX** section also appears to browse media by route.
 
 Each warehouse expands into a **folder tree**. Click one folder, or check a few, so search, tagging, and duplicates only consider that slice. Click the warehouse name or “whole warehouse” to see everything again.
 
@@ -14,7 +14,7 @@ Work one event folder at a time if the disk is huge.
 
 The search field is at the top of the right column. It only searches warehouses that are **plugged in and readable**.
 
-Type what you remember: a place, a subject, a filename fragment, a tag. Searching in Chinese also looks up matching English keywords (and the other way around). You can add your own pairs (names, brands) under **Settings → word mapping**.
+Type what you remember: a place, a subject, a filename fragment, a tag. Searching in Chinese also looks up matching English keywords (and the other way around). You can add your own pairs (names, brands) under **Settings → Glossary** (word mapping).
 
 Sort order is separate from *whether* a file appears.
 
@@ -36,3 +36,5 @@ A practical pattern:
 4. Leave the rest untagged. Use **Untagged** later if you want another pass.
 
 Removing a warehouse does not delete tags on disk; it only forgets the path in RollTag. Tags live with the warehouse in a `.rolltag` folder **on that drive**.
+
+Need a quick refresher? Click the **open book icon** at the top right of the toolbar to view the built-in **User Guide** anytime.

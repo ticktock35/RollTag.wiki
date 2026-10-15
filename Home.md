@@ -2,7 +2,7 @@
 
 RollTag is a **local viewer and library** for the photos and clips already on your Mac or external disks. Files stay where they are. Nothing is uploaded. Nothing is moved into a new “library” folder.
 
-The app follows macOS: Traditional Chinese on a Chinese Mac, English on an English Mac. You do **not** need an API key to browse, play, tag by hand, search, or find duplicates.
+The app follows macOS: Traditional Chinese on a Chinese Mac, English on an English Mac. You do **not** need an API key to browse, play, tag by hand, search, geotag, or find duplicates.
 
 This wiki is for people who have **years of camera cards, phone backups, travel disks, and mixed photo + video folders** — and who are tired of Finder being slow and Preview opening one file at a time.
 
@@ -11,8 +11,9 @@ This wiki is for people who have **years of camera cards, phone backups, travel 
 1. [Install](Getting-Started) and drag in a disk or a folder.
 2. Wait while it scans in the background. The grid starts filling in; you can already click around.
 3. [Look at photos and videos](Viewing-Photos-and-Videos) at original quality. Full screen, pinch to zoom, play clips, step to the next file.
-4. Later, [search and tag](Tags-and-Search) the trips and people you actually care about. You do not have to tag everything.
-5. When the same shot exists three times, [keep one copy](Duplicates-and-Disks).
+4. [Search and tag](Tags-and-Search) the trips and people you actually care about. Use on-device AI or hand tagging.
+5. Import [GPX tracks](GPX-Tracks-and-Geotagging) to geotag mirrorless camera photos along your journey without modifying original files.
+6. When the same shot exists multiple times, [keep one copy](Duplicates-and-Disks).
 
 ## Who it is for
 
@@ -32,8 +33,9 @@ This version is **macOS 14+ only**, one Mac at a time.
 
 - [[Getting-Started]] — install, add a disk, what scanning does
 - [[Viewing-Photos-and-Videos]] — browse, play, full screen, zoom
-- [[Tags-and-Search]] — folders, keywords, hand tags
+- [[Tags-and-Search]] — folders, keywords, hand tags, in-app guide
+- [[GPX-Tracks-and-Geotagging]] — import tracks, sync camera times, geotag non-destructively
 - [[Duplicates-and-Disks]] — extra copies, missing files, unplugging drives
-- [[Optional-AI-Tagging]] — only if you want help labelling a large pile
+- [[Optional-AI-Tagging]] — on-device local AI (Apple Vision, Florence-2, RAM++) and optional cloud models
 
 Product rules in detail: [SPEC.md](https://github.com/ticktock35/RollTag/blob/main/SPEC.md) in the repo. Download the app from [Releases](https://github.com/ticktock35/RollTag/releases).
