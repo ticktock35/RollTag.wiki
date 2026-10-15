@@ -11,7 +11,7 @@ This wiki is for people who have **years of camera cards, phone backups, travel 
 ## What you can do on day one
 
 1. [Install](Getting-Started) and drag in a disk or a folder.
-2. Wait while it scans in the background. The grid starts filling in; you can already click around.
+2. Wait while it builds the database index in the background (large libraries may take some time). The grid starts filling in immediately; you can already click around without waiting for the full scan to finish.
 3. [Look at photos and videos](Viewing-Photos-and-Videos) at original quality. Full screen, pinch to zoom, play clips, step to the next file.
 4. [Search and tag](Tags-and-Search) the trips and people you actually care about. Use on-device AI or hand tagging.
 5. Import [GPX tracks](GPX-Tracks-and-Geotagging) to geotag mirrorless camera photos along your journey without modifying original files.

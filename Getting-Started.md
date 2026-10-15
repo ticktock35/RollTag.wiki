@@ -25,6 +25,13 @@ That path becomes a **warehouse**. RollTag does not copy the files. It reads the
 - Files already known can show up in the grid before the walk is finished.
 - Thumbnails are built when a cell actually appears, not for the entire disk at once — so thousands of 4K files should not freeze the machine on import.
 
+> [!NOTE]
+> **Initial database creation takes time:**
+> When importing a large drive or folder containing thousands of photos and videos, RollTag needs time to scan file metadata (capture time, camera EXIF, GPS coordinates) and build the local index database.
+> - Scanning and database indexing run entirely in the background; progress is displayed next to the warehouse name in the sidebar.
+> - You **do not need to wait** for the entire database to finish building. Files can be clicked, previewed, played, and tagged as soon as they appear in the grid.
+> - Full database creation only happens on the first import. Subsequent app launches or plugging the drive back in will load the index instantly.
+
 You do **not** need to tag anything before you start looking.
 
 ## What RollTag recognises
